@@ -4,9 +4,7 @@ import Signup from "../components/Signup";
 function Home() {
   return (
     <>
-      <div className="min-h-screen w-full bg-amber-800">
-        <Nav />
-      </div>
+      <div className="min-h-screen w-full bg-amber-800"></div>
     </>
   );
 }

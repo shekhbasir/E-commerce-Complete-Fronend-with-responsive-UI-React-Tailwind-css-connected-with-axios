@@ -26,9 +26,12 @@ function Nav() {
         </div>
       </div>
       <div className="w-[50vw] flex justify-evenly m-3.5">
-        <div className="h-[30px] w-[70px] bg-gray-400 flex justify-center rounded-[10px] shadow-[5px_5px_black] hover:bg-gray-300 cursor-pointer hover:duration-200">
-          Home
-        </div>
+        <Link to="/">
+          <div className="h-[30px] w-[70px] bg-gray-400 flex justify-center rounded-[10px] shadow-[5px_5px_black] hover:bg-gray-300 cursor-pointer hover:duration-200">
+            Home
+          </div>
+        </Link>
+
         <div className="h-[30px] w-[70px] bg-gray-400 flex justify-center rounded-[10px] shadow-[5px_5px_black] hover:bg-gray-300 cursor-pointer hover:duration-200">
           About
         </div>
@@ -48,3 +51,5 @@ function Nav() {
 }
 
 export default Nav;
+
+//here i amgoing to wrting the code for the signuppage
